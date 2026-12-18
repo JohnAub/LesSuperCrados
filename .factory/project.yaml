@@ -1,0 +1,31 @@
+repo: JohnAub/LesSuperCrados
+product: Les Super-Crados
+context: |
+  A French single-player Godot 4.8 game for Linux x86-64 set in Montcrottin.
+  Preserve battle mode, free exploration and controller support. Use headless
+  tests on the server. Visual and performance checks require a Vulkan desktop.
+  Keep generated builds and incidental changes to test evidence out of commits.
+owner: JohnAub
+language: French
+timezone: Europe/Paris
+bot_prefix: crados
+agent: codex
+paths:
+  specs: specs/
+  tests: essais/
+  protected:
+    - .github/
+    - .factory/
+commands:
+  install: ./outils/atelier.sh importer
+  check: ""
+  test: ./outils/atelier.sh verifier
+  build: (test -x outils/linux_release.x86_64 || ./outils/atelier.sh modele) && ./outils/atelier.sh exporter
+test_framework: Godot 4.8 headless GDScript scenarios
+toolchain: {}
+release:
+  branch: main
+  merge: rebase
+  deploy: ""
+  url: ""
+support_label: support
