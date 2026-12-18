@@ -7,7 +7,7 @@
 
 ### Jouer
 
-**[Télécharger la dernière version pour Linux x86-64](https://github.com/JohnAub/LesSuperCrados/releases/latest/download/LesSuperCrados-Linux.tar.gz)**
+**[Télécharger la dernière version pour Linux x86-64](https://github.com/JohnAub/LesSuperCrados/releases/latest/download/LesSuperCrados-Linux.tar.gz)** · [Bande-annonce (MP4, 29 s)](https://github.com/JohnAub/LesSuperCrados/releases/download/0.1.5/Bande-annonce.mp4)
 
 Extraire l’archive, ouvrir le dossier `LesSuperCrados-Linux` et lancer `./Jouer.sh`.
 
@@ -25,7 +25,7 @@ Pour un enfant qui débute, sélectionner **Modes et difficulté → Très facil
 - [La fuite par le toit de la boulangerie](livraison/Fuite-du-boulanger.mp4)
 - [Vues des nouveaux quartiers](preuves/phase15/aperçu.jpg)
 - [Inventaire et licences](licences/INVENTAIRE.md)
-- Première version · [Rapport](RAPPORT.md) · [Captures](preuves/planche.png) · [Bande-annonce](livraison/Bande-annonce.mp4)
+- Première version · [Rapport](RAPPORT.md) · [Captures](preuves/planche.png)
 
 ### Sauvegarde
 
