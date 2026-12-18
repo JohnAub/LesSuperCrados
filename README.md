@@ -51,6 +51,25 @@ Ouvrir **project.godot** dans Godot 4.8, laisser l’import terminer et lancer l
 
 Les ateliers restent modifiables. Lire les consignes des [personnages](sources/heros/README.md), des [décors](sources/village/LISEZ-MOI.md) et de la [musique](sources/audio/LISEZMOI.md) avant de régénérer les données. Les scripts de production remplacent les rendus et maillages correspondants. Conserver les retouches manuelles dans un fichier distinct ou les reporter dans le générateur.
 
+### Activer le contrôle avant chaque commit
+
+Git n’active pas les hooks au clonage. Sur chaque nouveau poste, depuis la racine du projet, configurez le pseudo et l’adresse **noreply** de votre compte GitHub dans ce clone. Si la CLI `gh` est déjà connectée au bon compte, les commandes suivantes récupèrent ces informations.
+
+```bash
+git config --local user.name "$(gh api user --jq .login)"
+git config --local user.email "$(gh api user --jq '"\(.id)+\(.login)@users.noreply.github.com"')"
+```
+
+Avec Git 2.36 ou plus récent, Python 3.10+, Pillow, zstandard et curl, lancez le programme d’installation.
+
+```bash
+./outils/installer-hook.py
+```
+
+Sur Fedora, les deux modules Python sont fournis par `python3-pillow` et `python3-zstandard`. Vous pouvez aussi les installer dans un environnement isolé avec `python3 -m venv .git/privacy/venv` puis `.git/privacy/venv/bin/python -m pip install Pillow zstandard`.
+
+L’installation pour Linux x86-64 ou ARM64 télécharge Gitleaks dans les données locales de Git, vérifie son empreinte SHA-256 et active `.githooks` pour ce clone. Avant chaque commit, le hook vérifie l’identité Git et les fichiers indexés, notamment les chemins personnels, les secrets et les métadonnées des images et fichiers Blender. L’analyse se fait hors ligne. Pour la relancer manuellement, utilisez `git hook run pre-commit`.
+
 ### Reproduire les essais
 
 Les scripts cherchent `godot` dans le `PATH`. Pour utiliser un autre emplacement, définir `GODOT` avec le chemin absolu de l’exécutable de Godot 4.8. Chaque commande lance un processus borné, avec son propre répertoire temporaire privé sur disque sous `~/.cache/agent-tmp`. Les scénarios utilisent un profil en mémoire.
