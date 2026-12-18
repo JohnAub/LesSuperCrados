@@ -100,6 +100,7 @@ func test_controls():
 	await frames(8)
 
 func test():
+	await preload("res://essais/difficulty_descriptions.gd").new().run(self)
 	# Configuration historique de la recette. Le scénario manette vérifie Très facile.
 	g.settings.difficulty=0
 	check(g.menu.visible and g.kids.size()==10,"menu animé et dix enfants")
