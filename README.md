@@ -7,6 +7,10 @@
 
 ### Jouer
 
+**[Télécharger la dernière version pour Linux x86-64](https://github.com/JohnAub/LesSuperCrados/releases/latest/download/LesSuperCrados-Linux.tar.gz)**
+
+Extraire l’archive, ouvrir le dossier `LesSuperCrados-Linux` et lancer `./Jouer.sh`.
+
 Depuis le dossier du projet, lancer `./Jouer.sh`. Le script utilise en priorité **livraison/LesSuperCrados**, un exécutable autonome avec toutes les données incorporées. Avec cet exécutable, aucun éditeur, installateur, serveur ou accès à Internet n’est nécessaire. Depuis les sources seules, installer Godot 4.8 et lancer une première fois `./outils/atelier.sh importer` avant `./Jouer.sh`.
 
 Pour transporter le jeu, copier **livraison/LesSuperCrados-Linux.tar.gz**, extraire l’archive et lancer **Jouer.sh**. Le jeu nécessite une session graphique, un processeur x86-64 et un pilote Vulkan compatible avec Godot Forward+. Si une copie sur un autre système de fichiers a perdu le droit d’exécution, utiliser `chmod +x Jouer.sh LesSuperCrados` dans le dossier décompressé.
