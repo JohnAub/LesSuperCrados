@@ -279,12 +279,18 @@ func modes():
 			game.save()
 			show_panel("modes",i+3),5 if actif else 0,19)
 		if actif: headline(151+i*264,602,"SÉLECTIONNÉ",14,MINT,244,true,FORT)
-	var aide="Choisis « Très facile » pour apprendre à viser avec des adversaires plus lents."
-	if game.settings.difficulty==R.TRES_FACILE:
-		aide="Les rivaux sont plus lents. Maintiens "+game.pad_text("tir")+" ou le clic gauche pour tirer avec l’aide à la visée."
-		if not game.settings.help: aide="Les rivaux sont plus lents. Choisis « Très facile » à nouveau pour réactiver l’aide à la visée."
-	if game.settings.mode==2: aide="En promenade, tu peux t’entraîner sans adversaires, quelle que soit la difficulté."
-	headline(145,648,aide,19,MILK,1055,true,FIN)
+	# Même ordre que R.DIFF dans le profil.
+	const COMPORTEMENTS=[
+		"vont plus vite et visent mieux qu’en Très facile.",
+		"vont plus vite et visent mieux qu’en Petit héros.",
+		"sont les plus rapides et visent le mieux.",
+		"sont les plus lents et visent le moins bien.",
+	]
+	var promenade=game.settings.mode==2
+	var description="En Promenade libre, tu joues sans adversaires.\nEn bataille, les adversaires " if promenade else "Les adversaires "
+	description+=COMPORTEMENTS[game.settings.difficulty]
+	description+=" L’aide à la visée est activée." if game.settings.help else " L’aide à la visée est coupée."
+	headline(145,635,description,17 if promenade else 19,MILK,1055,true,FIN).size.y=62
 	done()
 	button(855,715,314,71,"JOUER !",func():game.start(),1,31)
 
