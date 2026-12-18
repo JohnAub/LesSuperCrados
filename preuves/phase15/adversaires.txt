@@ -1,0 +1,19 @@
+OK   navigation · 6416 polygones
+OK   boulangerie par la boutique puis la livraison · 2.8 s, passage à 0.56 m de la cible, arrivée (-8.761156, 0.000897, -23.78814)
+OK   le même adversaire a ouvert les deux portes
+OK   arche du marché · 3.7 s, passage à 0.01 m de la cible, arrivée (29.81276, -0.199105, 38.02813)
+OK   passerelle · 4.4 s, passage à 0.02 m de la cible, arrivée (65.83868, 0.241223, 33.99948)
+OK   pont de pierre · 5.6 s, passage à 0.02 m de la cible, arrivée (70.80142, 1.594725, -0.001529)
+OK   grange ouest-est · 4.4 s, passage à 0.01 m de la cible, arrivée (97.7644, 3.000901, -0.006475)
+OK   grange est-ouest · 4.6 s, passage à 0.03 m de la cible, arrivée (79.22739, 3.000991, 0.000136)
+OK   gué · 4.3 s, passage à 1.95 m de la cible, arrivée (48.20325, -0.76932, 18.23117)
+OK   retour de la colline, franchissement de la clôture par une entrée, aspiration puis recharge · 36 billes, position (33.68341, 0.000897, 26.23357)
+OK   le joueur à découvert est vu
+OK   le mur interrompt le suivi et la dernière position reste du bon côté
+OK   oubli après rupture de contact
+OK   tir intercepté par la façade, impact sans point
+OK   viseur dégagé en présence du texte « BEURK ! »
+OK   viseur dégagé en présence du texte « Nino la Frousse »
+OK   viseur dégagé en présence du texte « L’As du plan »
+OK   partie libre · présence de rivaux sur la place 75/76, à l’est 76/76, tirs à l’est observés 6, immobilité maximale en déplacement 0.58 s
+Bilan · 18 contrôles, 0 échecs

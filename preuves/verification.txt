@@ -1,0 +1,94 @@
+OK  menu animé et dix enfants
+OK  validation du menu par Entrée
+OK  choix de Prout-Man dans le menu
+OK  retour par Échap
+OK  réglage graphique par bouton
+OK  sélection de la promenade par le menu
+OK  démarrage effectif par Jouer
+OK  commande manette de la vue subjective
+OK  retour à la troisième personne au clavier
+OK  pause par la touche Menu de la manette
+OK  reprise par Échap
+OK  heros
+OK  costumes
+OK  medailles
+OK  modes
+OK  aide
+OK  options
+OK  contact sur la place
+OK  seuil de retour libre · Capitaine Passoire
+OK  seuil de retour libre · Nino la Frousse
+OK  seuil de retour libre · Zoé Zigzag
+OK  seuil de retour libre · Roi des Toits
+OK  seuil de retour libre · Lili Fusée
+OK  seuil de retour libre · Tom Ramasse
+OK  seuil de retour libre · L’As du plan
+OK  seuil de retour libre · Lulu la Gaffe
+OK  seuil de retour libre · Mina Malice
+OK  seuil de retour libre · Gus Turbo
+OK  reprise
+OK  retour de secours depuis la périphérie
+OK  maillage de navigation issu des collisions
+OK  accès à pied au parc (-27.0, 0.0, 9.0)
+OK  accès à pied au parc (24.0, 0.0, -28.0)
+OK  accès à pied au parc (32.0, 0.0, 28.0)
+OK  promenade sans adversaire
+OK  course avant
+OK  saut avec impulsion
+OK  réception
+OK  visée à l’épaule
+OK  tir du Cacaboum depuis le canon
+OK  rechargement temporisé
+OK  transfert exact du sac au chargeur
+OK  impact persistant sur le décor
+OK  coût et cadence · Cacaboum
+OK  coût et cadence · Crotto-Matic
+OK  coût et cadence · Méga-Prout
+OK  coût et cadence · Crott’Express
+OK  coût et cadence · Catapulte à caca
+OK  changement sans recharge ni cadence accélérée
+OK  aspiration dans un parc
+OK  tutoriel terminé et récompense débloquée
+OK  rechargement automatique sur sac vide
+OK  ramper
+OK  roulade
+OK  glissade en sprint
+OK  découverte du moulin
+OK  couleur de costume débloquée et portée
+OK  départ d’échelle
+OK  toit accessible et stable
+OK  gouttière praticable (-12.63, 0.0, -23.68)
+OK  gouttière praticable (-4.73, 0.0, -13.31)
+OK  gouttière praticable (13.91, 0.0, -13.93)
+OK  gouttière praticable (-0.54, 0.0, 14.54)
+OK  ouverture de la porte (-8.83, 0.0, -22.86)
+OK  porte ouverte
+OK  carton aplati à l’impact
+OK  écriture du profil d’essai
+OK  relecture identique des options, héros et médailles
+OK  déplacements autonomes de la majorité des neuf adversaires
+OK  bataille entre adversaires sans intervention du joueur
+OK  déblocage d’un adversaire après plusieurs tentatives sans progrès
+OK  un mur de la boulangerie coupe la vue de l’adversaire
+OK  adversaire retrouvé en terrain découvert
+OK  un enfant dissimulé échappe à la détection à distance
+OK  touche directe par projectile et attribution du point
+OK  retour de l’adversaire après lavage à 5.08 s, devant sa porte, avec bouclier
+OK  panique après une touche
+OK  lavabo et miroir partageant le monde réel
+OK  robinet
+OK  éponge
+OK  savon
+OK  taches en cours de nettoyage
+OK  rinçage complet
+OK  retour protégé sur la place
+OK  protection contre une seconde touche
+OK  victoire à dix touches
+OK  héros seul devant la caméra de victoire
+OK  retour des dix enfants et des effets à la manche suivante
+OK  capture puis points pour les Bleus
+OK  pas de tir fratricide
+OK  victoire au score des quartiers
+OK  défaite et écran de revanche
+OK  retour au menu
+93 contrôles, 0 échecs

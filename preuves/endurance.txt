@@ -1,0 +1,5 @@
+La grande bataille, graine 8515, Super-héros. Durée simulée 132.4 s. Tirs 208. Reprises après lavage 9/9. Collecteurs 5/9. Hauteur maximale des adversaires 10.19 m.
+Vainqueur : Lulu la Gaffe. Points de conquête visités : []. Scores : [0, 7, 7, 8, 8, 3, 9, 10, 3, 3]
+La guerre des quartiers, graine 8515, Super-héros. Durée simulée 73.0 s. Tirs 78. Reprises après lavage 8/9. Collecteurs 1/9. Hauteur maximale des adversaires 11.68 m.
+Vainqueur : Les Rouges. Points de conquête visités : [1, 0, 2]. Scores : [46.0386666666637, 100.012000000002]
+Échecs : 0

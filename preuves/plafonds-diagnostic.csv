@@ -1,0 +1,4 @@
+qualite,echelle,plafond,images,duree_s,moyenne_ips,mediane_ms,p95_ms,p99_ms,plus_de_1_5_periode,maximum_ms
+Haute qualité,0.90,60,883,15.005,58.85,16.704,18.143,19.760,5,204.880
+Haute qualité,0.90,30,424,15.016,28.24,33.243,34.844,35.990,2,895.611
+Haute qualité,0.90,60,896,15.010,59.69,16.699,18.131,18.991,2,44.283

@@ -1,0 +1,11 @@
+vue,carte,largeur,hauteur,qualite,echelle,adversaires,images,duree_s,moyenne_ips,mediane_ms,p95_ms,p99_ms,appels_dessin,triangles
+Fontaine,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,400,3.002,133.24,7.280,14.116,15.606,351,1327955
+Marché,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,392,3.007,130.35,7.289,14.246,16.877,340,1019928
+Arche,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,414,3.001,137.94,6.665,13.857,14.909,308,894162
+Lavoir,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,444,3.000,147.98,6.539,13.534,14.642,215,584496
+Passerelle,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,597,3.007,198.56,3.942,11.668,12.147,206,474666
+Hameau,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,488,3.004,162.46,5.342,12.474,14.379,192,314665
+Gué,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,358,3.006,119.08,7.658,14.442,17.615,419,1214042
+Parc,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,366,3.009,121.62,7.887,13.309,16.238,354,1093812
+Pont,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,392,3.005,130.45,7.399,12.184,14.592,374,1151412
+Place et clocher,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,9,351,3.000,116.99,8.224,14.504,17.180,316,1057808

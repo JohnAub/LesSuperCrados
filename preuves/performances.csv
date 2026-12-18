@@ -1,0 +1,5 @@
+rendu,carte,largeur,hauteur,qualite,echelle,images,duree_s,ips_moyenne,mediane_ms,p95_ms,p99_ms,appels_dessin,triangles
+forward_plus,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Équilibré,0.80,1050,6.446,162.89,4.751,12.118,13.051,349,1498291
+forward_plus,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Performance,0.65,1050,4.742,221.45,3.513,9.719,12.093,318,1226532
+forward_plus,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Haute qualité,0.90,845,6.505,129.90,7.569,14.703,15.586,359,1590081
+forward_plus,AMD Radeon 780M Graphics (RADV PHOENIX),1600,1000,Ultra,1.00,614,6.509,94.33,9.843,16.283,18.133,375,1690159

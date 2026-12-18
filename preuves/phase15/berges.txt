@@ -1,0 +1,15 @@
+OK   rive Z 18, sens -1, immersion 0.28 m, 6 gerbes, sortie -1.01 m
+OK   rive Z 18, sens 1, immersion 0.28 m, 6 gerbes, sortie -0.25 m
+OK   rive Z 11, sens -1, immersion 0.65 m, 6 gerbes, sortie -0.62 m
+OK   rive Z 11, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.28 m
+OK   rive Z -11, sens -1, immersion 0.65 m, 7 gerbes, sortie -0.25 m
+OK   rive Z -11, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.23 m
+OK   rive Z 26, sens -1, immersion 0.65 m, 6 gerbes, sortie -1.02 m
+OK   rive Z 26, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.24 m
+OK   rive Z -23, sens -1, immersion 0.65 m, 6 gerbes, sortie -0.21 m
+OK   rive Z -23, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.28 m
+OK   rive Z 45, sens -1, immersion 0.65 m, 6 gerbes, sortie -1.02 m
+OK   rive Z 45, sens 1, immersion 0.65 m, 7 gerbes, sortie -0.22 m
+OK   traversée au sec à Z 0
+OK   traversée au sec à Z 34
+0 échecs

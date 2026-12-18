@@ -1,0 +1,79 @@
+Montcrottin · contrôleur du héros, commandes simulées en promenade libre, 60 Hz
+OK  Village · 14 portes interactives détectées
+OK  Boulangerie · La baie vitrée arrête le tir
+OK  Boulangerie · Entrée fermée, commande et arrêt du tir
+OK  Boulangerie · Entrée ouverte avec la touche d’action
+OK  Boulangerie · Seconde porte fermée, commande et arrêt du tir
+OK  Boulangerie · Seconde porte ouverte avec la touche d’action
+OK  Boulangerie · Itinéraire du maillage à travers le bâtiment (11.8 m)
+OK  Boulangerie · Traversée vers la cour
+OK  Boulangerie · Retour vers la rue, sans replacer le héros
+OK  Boulangerie · Accès à la gouttière depuis le fournil
+OK  Boulangerie · Ascension depuis les livraisons et réception stable sur le toit
+OK  Chez nous · La baie vitrée arrête le tir
+OK  Chez nous · Entrée fermée, commande et arrêt du tir
+OK  Chez nous · Entrée ouverte avec la touche d’action
+OK  Chez nous · Passage du vestibule à la vasque
+OK  Chez nous · Seconde porte fermée, commande et arrêt du tir
+OK  Chez nous · Seconde porte ouverte avec la touche d’action
+OK  Chez nous · Itinéraire du maillage à travers le bâtiment (11.7 m)
+OK  Chez nous · Traversée vers la cour
+OK  Chez nous · Retour vers la rue, sans replacer le héros
+OK  Volets bleus · Entrée fermée, commande et arrêt du tir
+OK  Volets bleus · Entrée ouverte avec la touche d’action
+OK  Volets bleus · Seconde porte fermée, commande et arrêt du tir
+OK  Volets bleus · Seconde porte ouverte avec la touche d’action
+OK  Volets bleus · Itinéraire du maillage à travers le bâtiment (11.3 m)
+OK  Volets bleus · Traversée vers la cour
+OK  Volets bleus · Retour vers la rue, sans replacer le héros
+OK  Volets bruns · Entrée fermée, commande et arrêt du tir
+OK  Volets bruns · Entrée ouverte avec la touche d’action
+OK  Volets bruns · Seconde porte fermée, commande et arrêt du tir
+OK  Volets bruns · Seconde porte ouverte avec la touche d’action
+OK  Volets bruns · Itinéraire du maillage à travers le bâtiment (9.6 m)
+OK  Volets bruns · Traversée vers la cour
+OK  Volets bruns · Retour vers la rue, sans replacer le héros
+OK  Garage · Entrée fermée, commande et arrêt du tir
+OK  Garage · Entrée ouverte avec la touche d’action
+OK  Garage · Seconde porte fermée, commande et arrêt du tir
+OK  Garage · Seconde porte ouverte avec la touche d’action
+OK  Garage · Itinéraire du maillage à travers le bâtiment (10.6 m)
+OK  Garage · Traversée vers la cour
+OK  Garage · Retour vers la rue, sans replacer le héros
+OK  Ancienne grange · Entrée fermée, commande et arrêt du tir
+OK  Ancienne grange · Entrée ouverte avec la touche d’action
+OK  Ancienne grange · Seconde porte fermée, commande et arrêt du tir
+OK  Ancienne grange · Seconde porte ouverte avec la touche d’action
+OK  Ancienne grange · Itinéraire du maillage à travers le bâtiment (12.0 m)
+OK  Ancienne grange · Traversée vers la cour
+OK  Ancienne grange · Retour vers la rue, sans replacer le héros
+OK  La ferme · Entrée fermée, commande et arrêt du tir
+OK  La ferme · Entrée ouverte avec la touche d’action
+OK  La ferme · Seconde porte fermée, commande et arrêt du tir
+OK  La ferme · Seconde porte ouverte avec la touche d’action
+OK  La ferme · Itinéraire du maillage à travers le bâtiment (10.8 m)
+OK  La ferme · Traversée vers la cour
+OK  La ferme · Retour vers la rue, sans replacer le héros
+OK  Boulangerie · Escalier et palier
+OK  Boulangerie · Sortie par le balcon
+OK  Boulangerie · Réception dans la cour
+OK  Chez nous · Escalier et palier
+OK  Chez nous · Sortie par le balcon
+OK  Chez nous · Réception dans la cour
+OK  Volets bleus · Escalier et palier
+OK  Volets bleus · Sortie par le balcon
+OK  Volets bleus · Réception dans la cour
+OK  Volets bruns · Escalier et palier
+OK  Volets bruns · Sortie par le balcon
+OK  Volets bruns · Réception dans la cour
+OK  Garage · Escalier et palier
+OK  Garage · Sortie par le balcon
+OK  Garage · Réception dans la cour
+OK  Ancienne grange · Escalier et palier
+OK  Ancienne grange · Sortie par le balcon
+OK  Ancienne grange · Réception dans la cour
+OK  La ferme · Escalier et palier
+OK  La ferme · Sortie par le balcon
+OK  La ferme · Réception dans la cour
+OK  Caméra · 4951 segments visée-caméra testés en mouvement, 0 intersections avec le décor
+Bilan 77 contrôles, 0 échec(s).

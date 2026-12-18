@@ -1,0 +1,9 @@
+Archive Linux extraite hors du projet. Profil et caches isolés.
+a23124678d34386ec79a886efed45bbce9fef60dbaa4b2046a35a81c2e9ab327  LesSuperCrados-Linux/Jouer.sh
+4579181293197c3a9a5a275fab552555c44cd19a53ac425b6b2f797fd7398b01  LesSuperCrados-Linux/LesSuperCrados
+Contrôle de l’archive · PID 129774
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.363 - Forward+ - Using Device #0: AMD - AMD Radeon 780M Graphics (RADV PHOENIX)
+
+Navigation du village : 6416 polygones.
+AUTONOME OK · Très facile, manette simulée, tir réaffecté à X, lavabo et retour au jeu

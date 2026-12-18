@@ -1,0 +1,8 @@
+scene,qualite,echelle,images,duree_s,moyenne_ips,mediane_ms,p95_ms,p99_ms
+Place en combat,Haute qualité,0.90,269,2.355,114.25,8.809,13.943,15.628
+Parc des Toutous,Haute qualité,0.90,309,2.351,131.45,7.123,11.644,14.020
+Stade,Haute qualité,0.90,365,2.354,155.03,5.748,11.175,13.089
+Boulangerie,Haute qualité,0.90,301,2.358,127.64,7.526,12.450,14.412
+Toits,Haute qualité,0.90,268,2.353,113.91,8.939,13.525,15.689
+Moulin,Haute qualité,0.90,405,2.351,172.29,4.957,11.601,13.226
+Miroir et mousse,Haute qualité,0.90,272,2.359,115.29,6.897,13.585,13.748

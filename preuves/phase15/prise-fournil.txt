@@ -1,0 +1,13 @@
+Passage Du départ à la fontaine · 4.6 s · (-8.553504, 0.000896, -12.80478)
+OK   passage à (-8.564994, 0.000896, -12.80478) · Fermer la porte
+OK   passage à (-8.732316, 0.000896, -21.25456) · Fermer la porte
+Passage Sortie rue des livraisons · 10.6 s · (-12.49508, 0.000896, -24.18353)
+OK   ascension du fournil par la gouttière
+Passage Tuiles du fournil · 13.8 s · (-12.29081, 8.10551, -19.08898)
+OK   ligne de vue du toit vers le parc des Toutous
+Passage Descente vers le parc des Toutous · 20.4 s · (-26.9983, 0.000896, 5.870746)
+OK   aspiration effective depuis le jardin
+Passage Retour par la rue du petit vélo · 26.7 s · (0.240409, 0.000896, 1.438438)
+OK   partie complète sans replacement · 117.9 mètres, 26.7 secondes
+OK   caméra libre de la boutique au parc puis à la place
+Fin de prise · retour sur la place

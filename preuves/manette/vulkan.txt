@@ -1,0 +1,54 @@
+Événements de manette simulés dans Godot · X11 · manettes physiques détectées 0
+OK   nouveau profil en Très facile, visée active
+OK   lecture d’un ancien profil sans perdre niveau, héros ni médailles
+OK   réparation des boutons en double
+OK   réparation d’un code inconnu
+OK   appui et relâchement des 14 commandes réaffectées · anomalies []
+OK   clavier et souris préservés sans doublon
+OK   navigation au stick gauche sur la manette numéro 3
+OK   accès aux réglages par la croix puis A
+OK   passage à la colonne de droite
+OK   sélection de Tirer
+OK   la caméra et une légère pression ne changent pas les boutons
+OK   échange du tir et de la recharge
+OK   B peut être affecté à une action
+OK   annulation par le bouton actuel
+OK   affectation d’une gâchette
+OK   nouvelle configuration relue à l’identique depuis le disque
+OK   confirmation avant de supprimer la configuration
+OK   annulation de la remise à zéro
+OK   rétablissement des 14 commandes
+OK   retour en conservant la sélection
+OK   accès à la difficulté depuis l’accueil
+OK   Petit héros encore disponible
+OK   Très facile réactive l’aide à la visée
+OK   lancement de la bataille sans clavier
+OK   sac plein et douze secondes de protection au départ
+OK   déplacement par le stick gauche
+OK   zone morte du stick droit
+OK   rotation sur une manette dont l’identifiant n’est pas zéro
+OK   mise en pause
+OK   configuration accessible pendant la pause
+OK   A et RT échangés en cours de partie
+OK   retour en jeu sans tir involontaire
+OK   le saut répond à la gâchette à la place du tir
+OK   le bouton A tire une seule fois
+OK   pause et neutralisation de la caméra en cas de déconnexion
+OK   rival à 17.0 degrés, aucun tir sans appui
+OK   désactivation de la visée assistée
+OK   la même cible est hors de l’aide de Petit héros
+OK   aucune accroche sur un allié
+OK   aucune accroche sur un héros protégé
+OK   LT seul rapproche doucement la visée et allume le viseur sans tirer
+OK   la cible est relâchée quand on lâche la gâchette
+OK   RT seul touche le rival décentré, par projectile
+OK   rechargement dès la dernière bille
+OK   rechargement terminé sans appui supplémentaire
+OK   la façade de la boulangerie coupe l’accroche
+OK   le tutoriel montre la nouvelle touche d’aspiration
+OK   les commandes du lavabo s’affichent dès l’arrivée
+OK   une gâchette maintenue valide une seule étape
+OK   lavage et rinçage complets à la manette
+OK   retour en jeu avec dix secondes de protection
+OK   bataille de 11 s avec RT seul · 24 tirs, 4 touches, 0 lavages
+52 contrôles, 0 échecs

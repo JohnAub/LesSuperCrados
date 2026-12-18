@@ -1,0 +1,42 @@
+Graine 8751
+Passage Fontaine · 1.7 s · (0.411737, 0.000896, 0.806354)
+Passage Devant la maison · 3.9 s · (3.631216, 0.000896, 13.87568)
+OK   passage à (3.633796, 0.000896, 13.88653) · Fermer la porte
+Passage Vestibule · 6.6 s · (5.919164, 0.000896, 21.74015)
+OK   passage à (5.928879, 0.000896, 21.74328) · Fermer la porte
+Passage Rue du marché · 9.3 s · (11.27568, 0.000896, 29.58332)
+Passage Arche et cour · 13.6 s · (33.07246, -0.197062, 38.00243)
+Passage Lavoir · 16.7 s · (48.59782, -0.846158, 34.1394)
+Passage Passerelle · 19.3 s · (64.98698, 0.03772, 34.00033)
+Passage Côte de la ferme · 26.8 s · (81.58367, 3.000983, 0.00328)
+Passage Grange traversée · 30.7 s · (98.47723, 3.0009, 8.59114)
+Passage Cour de ferme · 36.9 s · (65.42819, 0.129322, 17.99944)
+Passage Gué · 39.4 s · (49.4171, -0.975105, 17.99999)
+OK   pas dans l’eau durant la boucle
+Passage Clos des Chiots · 42.7 s · (34.90832, 0.000896, 27.99682)
+OK   aspiration dans le parc (24 puis 36 billes)
+Passage Retour par la rue de l’épicerie · 53.7 s · (2.423475, 0.000896, 1.24866)
+OK   boucle sans repositionnement, neuf rivaux, 311.3 m en 53.7 s, plus grand déplacement par pas 0.133 m
+OK   aucun mur entre la caméra et son pivot pendant le parcours (0 intersections)
+OK   rive Z 18, sens -1, immersion 0.28 m, 6 gerbes, sortie -1.01 m
+OK   rive Z 18, sens 1, immersion 0.28 m, 6 gerbes, sortie -0.25 m
+OK   rive Z 11, sens -1, immersion 0.65 m, 6 gerbes, sortie -0.62 m
+OK   rive Z 11, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.28 m
+OK   rive Z -11, sens -1, immersion 0.65 m, 7 gerbes, sortie -0.25 m
+OK   rive Z -11, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.23 m
+OK   rive Z 26, sens -1, immersion 0.65 m, 6 gerbes, sortie -1.02 m
+OK   rive Z 26, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.24 m
+OK   rive Z -23, sens -1, immersion 0.65 m, 6 gerbes, sortie -0.21 m
+OK   rive Z -23, sens 1, immersion 0.65 m, 6 gerbes, sortie -0.28 m
+OK   rive Z 45, sens -1, immersion 0.65 m, 6 gerbes, sortie -1.02 m
+OK   rive Z 45, sens 1, immersion 0.65 m, 7 gerbes, sortie -0.22 m
+OK   traversée au sec à Z 0
+OK   traversée au sec à Z 34
+OK   passage sous la remise et retour debout
+OK   saut vers 0.54 m, réception (25.90754, 0.540637, 40.65)
+OK   saut vers 1.30 m, réception (26.85004, 1.300079, 40.65)
+OK   saut vers 2.08 m, réception (28.8384, 2.080894, 40.65)
+OK   saut vers 2.87 m, réception (31.38457, 2.870078, 40.65)
+OK   saut vers 3.64 m, réception (33.22542, 3.6409, 40.65)
+OK   saut vers 4.34 m, réception (33.15551, 4.339894, 42.87049)
+0 échecs

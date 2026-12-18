@@ -1,0 +1,9 @@
+.godot/
+*.blend[0-9]
+__pycache__/
+*.tmp
+*.log
+livraison/*
+!livraison/.gdignore
+preuves/rushes/
+outils/linux_release.x86_64

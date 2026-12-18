@@ -1,0 +1,39 @@
+; Les Super-Crados — La bataille de Montcrottin
+config_version=5
+
+[application]
+config/name="Les Super-Crados"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="LesSuperCrados"
+config/description="La bataille de Montcrottin"
+run/main_scene="res://montcrottin.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0.043, 0.075, 0.18, 1)
+boot_splash/image="res://interface/logo.png"
+boot_splash/fullsize=false
+config/icon="res://interface/ecusson.svg"
+[autoload]
+Son="*res://son/orchestre.gd"
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1600
+window/size/window_height_override=1000
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+[physics]
+common/physics_ticks_per_second=60
+3d/physics_engine="Jolt Physics"
+[navigation]
+3d/default_cell_size=0.18
+3d/default_cell_height=0.125
+[rendering]
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="mobile"
+lights_and_shadows/directional_shadow/size=2048
+anti_aliasing/quality/screen_space_aa=1
+textures/default_filters/anisotropic_filtering_level=2
+occlusion_culling/use_occlusion_culling=true
+environment/defaults/default_clear_color=Color(0.46, 0.77, 1, 1)
+[internationalization]
+locale/fallback="fr"
